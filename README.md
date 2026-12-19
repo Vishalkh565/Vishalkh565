@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Vishal Khuraijam
 
-<!--
-**Vishalkh565/Vishalkh565** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack & Web Developer | Data Analyst | B.Tech CSE '26, Bengaluru, India**
 
-Here are some ideas to get you started:
+## Skills
+- React, Next.js, Vite, JavaScript, HTML/CSS
+- Python, SQL, Machine Learning (Random Forest, Gradient Boosting)
+- Kotlin, Jetpack Compose, Firebase (Android intern at MindMatrix)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Noetic](https://noetic-cinematic.vercel.app)
+- [VIVET](https://v-ivet-store.vercel.app)
+- [DentOra](https://dentora-clinic.vercel.app)
+- UPI Fraud Detection (ML)
+
+## Contact
+- Email: vishalkh1010@gmail.com
+- LinkedIn: https://www.linkedin.com/in/vishal-khuraijam-117464302
+
+Open to Full Stack / Web Developer / Data Analyst roles, immediate joining.
